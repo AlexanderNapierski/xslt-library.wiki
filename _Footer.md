@@ -1,0 +1,1 @@
+Alexander Napierski | All rights reserved
